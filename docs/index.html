@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Residual Family Augmentation for Detecting Images from High-Fidelity Autoencoders</title>
+<meta name="description" content="Residual Family Augmentation (RFA), ICLR 2027: code, weights, data and paper.">
+<style>
+  :root { --ink: #1d1d1f; --muted: #5b5b66; --line: #e3e3e8; --btn: #1d1d1f; --btn-ink: #ffffff; --soon: #8a8a94; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; color: var(--ink); line-height: 1.6; background: #ffffff; }
+  main { max-width: 920px; margin: 0 auto; padding: 48px 20px 64px; }
+  h1 { font-size: 2.0rem; line-height: 1.25; text-align: center; margin: 0 0 16px; }
+  .venue { text-align: center; color: var(--muted); font-weight: 600; margin: 0 0 12px; }
+  .authors, .affils { text-align: center; margin: 0; }
+  .authors { font-size: 1.1rem; }
+  .affils { color: var(--muted); font-size: 0.95rem; margin-top: 4px; }
+  .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 24px 0 8px; }
+  .links a, .links span { display: inline-block; padding: 8px 18px; border-radius: 999px; font-weight: 600; text-decoration: none; }
+  .links a { background: var(--btn); color: var(--btn-ink); }
+  .links span { border: 1px dashed var(--soon); color: var(--soon); }
+  .note { text-align: center; color: var(--muted); font-size: 0.9rem; margin: 0 0 32px; }
+  h2 { font-size: 1.35rem; margin: 40px 0 12px; border-bottom: 1px solid var(--line); padding-bottom: 6px; }
+  figure { margin: 24px 0; }
+  figure img { width: 100%; height: auto; display: block; }
+  figcaption { color: var(--muted); font-size: 0.92rem; margin-top: 8px; }
+  p { text-align: justify; }
+  pre { background: #f5f5f7; border: 1px solid var(--line); border-radius: 8px; padding: 14px; overflow-x: auto; font-size: 0.85rem; }
+  footer { color: var(--muted); font-size: 0.85rem; text-align: center; margin-top: 48px; }
+</style>
+</head>
+<body>
+<main>
+  <p class="venue">ICLR 2027</p>
+  <h1>Residual Family Augmentation for Detecting Images from High-Fidelity Autoencoders</h1>
+  <p class="authors">GeunWoo Bae<sup>1</sup>, YoungJoon Yoo<sup>1,2</sup></p>
+  <p class="affils"><sup>1</sup>Department of Artificial Intelligence, Chung-Ang University &nbsp; <sup>2</sup>SNUAILAB</p>
+
+  <nav class="links" aria-label="Resources">
+    <span title="arXiv">Paper: coming soon</span>
+    <a href="https://github.com/GWB21/RFA">Code</a>
+    <!-- Replace each span with <a href="...">Paper</a> / <a href="...">Weights</a> / <a href="...">Data</a> once the item is on Hugging Face. -->
+    <span title="Hugging Face">Weights: coming soon</span>
+    <span title="Hugging Face">Data: coming soon</span>
+  </nav>
+  <p class="note">The code, the evaluation lists and the per-image scores of every benchmark are in the GitHub repository. The paper link, the weights and the images that we generated will be added here.</p>
+
+  <figure>
+    <img src="static/overview.jpg" alt="Training of the detector: the residual of a fixed SD 2.1 autoencoder is added back to the photograph at several magnitudes and both signs, plus a second reconstruction pass, and a DINOv2 ViT-B backbone with its patch embedding resampled to 7 pixels is trained on the result.">
+    <figcaption>Training of our detector with DINOv2 ViT-B/7, the ViT-B/14 backbone with its patch embedding resampled to 7 pixels. f<sub>k</sub>(x) is the k-th pass of the fixed SD 2.1 autoencoder and x&#771;<sub>k</sub><sup>&beta;</sup> the image with its residual scaled; residuals are shown at 8&times;.</figcaption>
+  </figure>
+
+  <h2>Abstract</h2>
+  <p>AI-generated image (AIGI) detection has advanced rapidly, yet on the newest text-to-image models even robust detectors degrade sharply. In this paper, we find that the reconstruction residuals (the difference between a photograph and its autoencoder reconstruction) of different autoencoders share one pattern and differ mainly in amplitude and spatial scale. From this property, we derive a diagnostic, the Residual Scaling Sweep, and a simple remedy. The sweep shows that most detectors trained with existing recipes respond only near the magnitude and the sign of their training residual, and they fail to keep up with recent generators, which leave particularly weaker residuals at finer scales. We therefore propose <em>Residual Family Augmentation</em>: the residual is added back to the photograph within a bounded range of magnitudes and at both signs, all labeled fake, plus a second reconstruction pass. The detector then no longer depends on the magnitude or sign of one residual and responds across that range, including the weaker residuals of autoencoders never seen in training. Notably, we find that simply halving the patch of the pretrained backbone, which adds no parameter, restores the residual to scales the backbone retains, and the augmentation reaches its full gain only under the resampled patch. Trained on a single, older autoencoder, our detector leads seven public detectors by five points or more in mean balanced accuracy over eleven sets from the newest generators, while remaining competitive with the best baseline across public benchmarks.</p>
+
+  <h2>Residual Scaling Sweep</h2>
+  <figure>
+    <img src="static/sweep.jpg" alt="(a) One decoder's residual added back to a photograph at scales from minus one to 2.8. (b) Balanced accuracy of seven public detectors along the sweep, with older 4-channel decoders in blue and newer decoders in red.">
+    <figcaption>(a) One decoder's residual added back to the photograph at scale &beta;; &beta; and &minus;&beta; change the image by the same amount (equal PSNR) and differ in sign. Residuals at 4&times;. (b) Seven public detectors on the sweep: older 4-channel decoders in blue, newer decoders with 16 or more latent channels in red; one line per decoder.</figcaption>
+  </figure>
+
+  <h2>BibTeX</h2>
+<pre>@inproceedings{bae2027rfa,
+  title     = {Residual Family Augmentation for Detecting Images from High-Fidelity Autoencoders},
+  author    = {Bae, GeunWoo and Yoo, YoungJoon},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027}
+}</pre>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,68 @@
+bench,set,n_real,n_fake,source
+xaigd,FLUX.1_dev,500,500,"X-AIGD (Coxy7/X-AIGD): generated from the parquet files, real photographs via the X-AIGD downloader"
+xaigd,FLUX.1_dev-iPhonePhoto,500,500,"X-AIGD (Coxy7/X-AIGD): generated from the parquet files, real photographs via the X-AIGD downloader"
+xaigd,HYDiT_1.2,500,500,"X-AIGD (Coxy7/X-AIGD): generated from the parquet files, real photographs via the X-AIGD downloader"
+xaigd,Infinity,500,500,"X-AIGD (Coxy7/X-AIGD): generated from the parquet files, real photographs via the X-AIGD downloader"
+xaigd,Lumina_Next,500,500,"X-AIGD (Coxy7/X-AIGD): generated from the parquet files, real photographs via the X-AIGD downloader"
+xaigd,PA_alpha,500,500,"X-AIGD (Coxy7/X-AIGD): generated from the parquet files, real photographs via the X-AIGD downloader"
+xaigd,SDXL_1.0,500,500,"X-AIGD (Coxy7/X-AIGD): generated from the parquet files, real photographs via the X-AIGD downloader"
+xaigd,SDXL_realism_engine,500,500,"X-AIGD (Coxy7/X-AIGD): generated from the parquet files, real photographs via the X-AIGD downloader"
+xaigd,SD_1.4,500,500,"X-AIGD (Coxy7/X-AIGD): generated from the parquet files, real photographs via the X-AIGD downloader"
+xaigd,SD_1.5_realistic_vision,500,500,"X-AIGD (Coxy7/X-AIGD): generated from the parquet files, real photographs via the X-AIGD downloader"
+xaigd,SD_3,500,500,"X-AIGD (Coxy7/X-AIGD): generated from the parquet files, real photographs via the X-AIGD downloader"
+xaigd,SD_3.5L,500,500,"X-AIGD (Coxy7/X-AIGD): generated from the parquet files, real photographs via the X-AIGD downloader"
+xaigd,SD_3.5L-iPhonePhoto,500,500,"X-AIGD (Coxy7/X-AIGD): generated from the parquet files, real photographs via the X-AIGD downloader"
+newt2i,cogview4,500,500,"ours: generated images on our HF dataset, real photographs = X-AIGD photographs of the same id"
+newt2i,flux2,500,500,"ours: generated images on our HF dataset, real photographs = X-AIGD photographs of the same id"
+newt2i,krea,500,500,"ours: generated images on our HF dataset, real photographs = X-AIGD photographs of the same id"
+newt2i,qwen,500,500,"ours: generated images on our HF dataset, real photographs = X-AIGD photographs of the same id"
+newt2i,sana,500,500,"ours: generated images on our HF dataset, real photographs = X-AIGD photographs of the same id"
+newt2i,zimage,500,500,"ours: generated images on our HF dataset, real photographs = X-AIGD photographs of the same id"
+recon,cogview4,500,500,ours: rebuild with scripts/build_recon_test_sets.py from the X-AIGD photographs
+recon,emu3_vq,500,500,ours: rebuild with scripts/build_recon_test_sets.py from the X-AIGD photographs
+recon,flux,500,500,ours: rebuild with scripts/build_recon_test_sets.py from the X-AIGD photographs
+recon,flux2,500,500,ours: rebuild with scripts/build_recon_test_sets.py from the X-AIGD photographs
+recon,lg_f16,500,500,ours: rebuild with scripts/build_recon_test_sets.py from the X-AIGD photographs
+recon,lg_f8,500,500,ours: rebuild with scripts/build_recon_test_sets.py from the X-AIGD photographs
+recon,qwen,500,500,ours: rebuild with scripts/build_recon_test_sets.py from the X-AIGD photographs
+recon,sana_dc,500,500,ours: rebuild with scripts/build_recon_test_sets.py from the X-AIGD photographs
+recon,sd14,500,500,ours: rebuild with scripts/build_recon_test_sets.py from the X-AIGD photographs
+recon,sd_ftmse,500,500,ours: rebuild with scripts/build_recon_test_sets.py from the X-AIGD photographs
+recon,sdxl,500,500,ours: rebuild with scripts/build_recon_test_sets.py from the X-AIGD photographs
+recon,sr4_d4,500,500,ours: rebuild with scripts/build_recon_test_sets.py from the X-AIGD photographs
+genimage,adm,500,500,GenImage test split
+genimage,biggan,500,500,GenImage test split
+genimage,glide,500,500,GenImage test split
+genimage,midjourney,500,500,GenImage test split
+genimage,sdv4,500,500,GenImage test split
+genimage,sdv5,500,500,GenImage test split
+genimage,vqdm,500,500,GenImage test split
+genimage,wukong,500,500,GenImage test split
+synthbuster,dalle2,500,500,Synthbuster (generated) + RAISE-1k (real)
+synthbuster,dalle3,500,500,Synthbuster (generated) + RAISE-1k (real)
+synthbuster,firefly,500,500,Synthbuster (generated) + RAISE-1k (real)
+synthbuster,glide,500,500,Synthbuster (generated) + RAISE-1k (real)
+synthbuster,midjourney-v5,500,500,Synthbuster (generated) + RAISE-1k (real)
+synthbuster,stable-diffusion-1-3,500,500,Synthbuster (generated) + RAISE-1k (real)
+synthbuster,stable-diffusion-1-4,500,500,Synthbuster (generated) + RAISE-1k (real)
+synthbuster,stable-diffusion-2,500,500,Synthbuster (generated) + RAISE-1k (real)
+synthbuster,stable-diffusion-xl,500,500,Synthbuster (generated) + RAISE-1k (real)
+rajan_orig,kandinsky,500,500,"AlignedForensics evaluation set, original"
+rajan_orig,latent_consistency,500,500,"AlignedForensics evaluation set, original"
+rajan_orig,mj,500,500,"AlignedForensics evaluation set, original"
+rajan_orig,pixelart,500,500,"AlignedForensics evaluation set, original"
+rajan_orig,playground,500,500,"AlignedForensics evaluation set, original"
+rajan_orig,sd,500,500,"AlignedForensics evaluation set, original"
+rajan_pp,kandinsky,500,500,"AlignedForensics evaluation set, post-processed"
+rajan_pp,latent_consistency,500,500,"AlignedForensics evaluation set, post-processed"
+rajan_pp,mj,500,500,"AlignedForensics evaluation set, post-processed"
+rajan_pp,pixelart,500,500,"AlignedForensics evaluation set, post-processed"
+rajan_pp,playground,500,500,"AlignedForensics evaluation set, post-processed"
+rajan_pp,sd,500,500,"AlignedForensics evaluation set, post-processed"
+gan7,biggan,500,500,ForenSynths (CNNDetection) test set
+gan7,cyclegan,500,500,ForenSynths (CNNDetection) test set
+gan7,gaugan,500,500,ForenSynths (CNNDetection) test set
+gan7,progan,500,500,ForenSynths (CNNDetection) test set
+gan7,stargan,500,500,ForenSynths (CNNDetection) test set
+gan7,stylegan,500,500,ForenSynths (CNNDetection) test set
+gan7,stylegan2,500,500,ForenSynths (CNNDetection) test set

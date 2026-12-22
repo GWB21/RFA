@@ -1,0 +1,13 @@
+# Python 3.11. Install PyTorch first, built for your CUDA driver (see README.md); we tested
+#   torch==2.13.0 from https://download.pytorch.org/whl/cu130 and torch==2.6.0 from https://download.pytorch.org/whl/cu124
+transformers==5.12.1
+safetensors==0.8.0
+huggingface-hub==1.21.0
+numpy==2.4.6
+pillow==12.3.0
+opencv-python-headless==5.0.0.93   # training augmentation
+
+# only for rebuilding the data (scripts/)
+diffusers==0.39.0
+accelerate==1.14.0
+pyarrow==24.0.0
