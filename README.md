@@ -14,6 +14,18 @@ learns the whole family of autoencoder residuals instead of the one autoencoder 
 | Weights | Hugging Face, coming soon (final model and two more training seeds) |
 | Data | [DATA.md](DATA.md); generated images on Hugging Face, coming soon |
 
+## Overview
+
+<p align="center"><img src="docs/static/overview.jpg" width="100%" alt="Training of the detector: residual scaling, second reconstruction pass, and a DINOv2 ViT-B backbone with its patch embedding resampled to 7 pixels"></p>
+
+**Training.** Each photograph passes once or twice through the fixed SD 2.1 autoencoder. The residual is added back to
+the photograph at several magnitudes and both signs, and every such image is labeled fake.
+
+<p align="center"><img src="docs/static/sweep.jpg" width="100%" alt="Residual Scaling Sweep: one residual added back to a photograph at scales from -1 to 2.8, and the balanced accuracy of seven public detectors along the sweep"></p>
+
+**Residual Scaling Sweep.** (a) One residual added back to a photograph at scale β. (b) Balanced accuracy of seven
+public detectors along the sweep, with older 4-channel decoders in blue and newer decoders in red.
+
 ## Release status
 
 - [x] Inference, evaluation and training code (final recipe of the paper)
