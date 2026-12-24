@@ -10,7 +10,7 @@ learns the whole family of autoencoder residuals instead of the one autoencoder 
 | | |
 |---|---|
 | Project page | https://gwb21.github.io/RFA |
-| Paper | coming soon |
+| Paper | https://arxiv.org/abs/2612.38249 |
 | Weights | Hugging Face, coming soon (final model and two more training seeds) |
 | Data | [DATA.md](DATA.md); generated images on Hugging Face, coming soon |
 
